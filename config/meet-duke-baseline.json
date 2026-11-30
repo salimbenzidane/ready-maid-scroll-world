@@ -1,20 +1,24 @@
 {
   "version": 3,
   "approvedAt": "2026-11-30",
-  "sourceCommit": "cb11ba829faca3c5b400a5440f654f87dc3e9fae",
+  "sourceCommit": "a8cb1394d35195d62e3fb9746cf018431c8ad494",
   "source": "Owner-confirmed approved three-section Readymaid homepage",
   "hashAlgorithm": "sha256",
   "hashes": {
-    "index.html": "2c9f7a74253ad18de17f913c593719490771a70dbb7f86dd7c0511d6e8c5428d",
+    "index.html": "b02ea76b90e56fa19a9289720747e05b8297d34afb1680c4113c9e01c82842be",
     "script.js": "705af0186db258795e4582fc8c656ef88ad576251e1cd6cffee24ac0cc27a385",
     "site-v2/styles.css": "75c370cc694ae08d912809f11868feab646a4cc6807bea8fa73b1e90aa3c1413",
     "site-v2/footer-precision.css": "64ebfe4ab9b6154f3dcf8025a1a5edbbe8ccc289da2ddbe21a0a83e7ddaf45f6",
     "site-v2/video-showcase.css": "6f64e442480c229276569a554e6ba58298def3cef2bb3da115c8f85445097e91",
     "site-v2/video-showcase.js": "980131bb064e84be5b537c0c19830a57fef84b23c32372b0b81c4a956ab72ebe",
     "site-v2/site-language.js": "ca3ba75711cf58e3c05de15351a7cd6312d4393d9c0da3fb2f8886d60f5a42b9",
-    "site-v2/assets/readymaid-logo.png": "0d28aec608b73e4980502b4687562037598fea3bee2333beb3667b894bec9e31",
+    "site-v2/assets/readymaid-logo.png": "70a64d70e30d887b1429f1209fe703f70631c7f97daf3f3c4393ba63931b0e99",
     "site-v2/seo-integration.css": "906f0957cba75bd975eee38bce69a9df548b70a062f60b577c9e16f8daa6ebf6",
-    "site-v2/analytics.js": "ab952ad6f60ddb24410eef76edc80c12c52e1bd33974d1a2941ad89d13caae10"
+    "site-v2/analytics.js": "ab952ad6f60ddb24410eef76edc80c12c52e1bd33974d1a2941ad89d13caae10",
+    "site-v2/assets/readymaid-logo-640.webp": "64b1dd72562838430a822b565b106f1a1b1bc713733ba7dd9284f5d081c6a33d",
+    "site-v2/assets/brand/ready-care-footer-640.webp": "fc9b1b23e5784f048978610d0f361fd6e26e90e83401f90f8d8b68cec991745e",
+    "site-v2/assets/brand/ready-care-header-master.png": "c068f02dd3a8623dc763c41e1ed6e551ff693d2f20e1dd8bfd537c2cf089846f",
+    "site-v2/assets/brand/ready-care-footer-master.png": "0e68f5d8fdc9b9eb050f42800677e9584e765d727563269707263912c011de0f"
   },
   "mediaFiles": [
     "site-v2/assets/customer-interview-original.mp4",
