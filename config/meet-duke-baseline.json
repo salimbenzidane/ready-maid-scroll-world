@@ -1,11 +1,11 @@
 {
   "version": 3,
   "approvedAt": "2026-11-30",
-  "sourceCommit": "a8cb1394d35195d62e3fb9746cf018431c8ad494",
+  "sourceCommit": "755b152772b1120470354b7e3aef8ceb2808a633",
   "source": "Owner-confirmed approved three-section Readymaid homepage",
   "hashAlgorithm": "sha256",
   "hashes": {
-    "index.html": "b02ea76b90e56fa19a9289720747e05b8297d34afb1680c4113c9e01c82842be",
+    "index.html": "e8d42f02a625a736930b33078e727ca01bc4cac577a11d19464d387945ab6c92",
     "script.js": "705af0186db258795e4582fc8c656ef88ad576251e1cd6cffee24ac0cc27a385",
     "site-v2/styles.css": "75c370cc694ae08d912809f11868feab646a4cc6807bea8fa73b1e90aa3c1413",
     "site-v2/footer-precision.css": "64ebfe4ab9b6154f3dcf8025a1a5edbbe8ccc289da2ddbe21a0a83e7ddaf45f6",
@@ -18,7 +18,10 @@
     "site-v2/assets/readymaid-logo-640.webp": "64b1dd72562838430a822b565b106f1a1b1bc713733ba7dd9284f5d081c6a33d",
     "site-v2/assets/brand/ready-care-footer-640.webp": "fc9b1b23e5784f048978610d0f361fd6e26e90e83401f90f8d8b68cec991745e",
     "site-v2/assets/brand/ready-care-header-master.png": "c068f02dd3a8623dc763c41e1ed6e551ff693d2f20e1dd8bfd537c2cf089846f",
-    "site-v2/assets/brand/ready-care-footer-master.png": "0e68f5d8fdc9b9eb050f42800677e9584e765d727563269707263912c011de0f"
+    "site-v2/assets/brand/ready-care-footer-master.png": "0e68f5d8fdc9b9eb050f42800677e9584e765d727563269707263912c011de0f",
+    "site-v2/assets/brand/ready-care-header-v1.png": "70a64d70e30d887b1429f1209fe703f70631c7f97daf3f3c4393ba63931b0e99",
+    "site-v2/assets/brand/ready-care-header-v1-640.webp": "64b1dd72562838430a822b565b106f1a1b1bc713733ba7dd9284f5d081c6a33d",
+    "site-v2/assets/brand/ready-care-footer-v1-640.webp": "fc9b1b23e5784f048978610d0f361fd6e26e90e83401f90f8d8b68cec991745e"
   },
   "mediaFiles": [
     "site-v2/assets/customer-interview-original.mp4",
