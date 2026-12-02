@@ -17,7 +17,7 @@ Source of truth: accepted GitHub main in `salimbenzidane/ready-maid-scroll-world
 - Keep all 47 existing sitemap URLs and their target pages on readymaid.my, including 26 current guide articles and service/location pages.
 - Keep `/refund-policy/`, `/fees-payment-replacement-policy/`, `/licence-company-verification/`, `/contact-ready-maid/`, `/domestic-helper-faq/` live, indexable, and internally linked.
 - Keep refund and fees pages visible through the homepage footer, with mutually consistent business information.
-- Preserve n8n as SEO worker scheduler, the existing deterministic guide-CREATE boundary, and the existing VPS-based CI workflow; no duplicate scheduler or alternate CMS.
+- Following the owner-directed CI retirement, automatic guide publishing may be paused by retiring only the existing 15-minute CI dispatcher after independent review and verification that no required publish job is active or stranded. Preserve existing Search Console collection, SEO evidence, pending publish state and the approved website; do not delete the shared SEO broker or data. Routine manual SEO research and content preparation follow the existing Readymaid Obsidian instructions without CI. Retain the deterministic guide-CREATE boundary and all production release checks; manual publication is not authorized until its existing approved CI-free execution path is verified. No duplicate scheduler, alternate CMS or new infrastructure. This change does not itself authorize runner deletion or disable any live workflow.
 - Old root `styles.css` and `script.js` remain for legacy SEO pages. Approved new-home assets are namespaced under `/site-v2/`.
 - No catch-all rewrite/proxy to the historical Vercel deployment.
 
