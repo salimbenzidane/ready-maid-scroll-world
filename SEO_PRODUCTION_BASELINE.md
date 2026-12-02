@@ -21,6 +21,19 @@ Source of truth: accepted GitHub main in `salimbenzidane/ready-maid-scroll-world
 - Old root `styles.css` and `script.js` remain for legacy SEO pages. Approved new-home assets are namespaced under `/site-v2/`.
 - No catch-all rewrite/proxy to the historical Vercel deployment.
 
+## Exact publishing pause for independent review
+
+Use only the existing Readymaid Plugin bounded n8n workflow update, for RM-SEO-001-SORO-AUTOPILOT (QcVSotVBO4vut9UK). Reviewed live identity: updatedAt 2026-10-06T03:21:44.747Z; draft and active version 46944009-5043-496f-b8e9-376567169094. If either definition or identity differs, stop and reconcile before applying. Before mutation, verify no active or stranded required publish run and no required queued or in-progress GitHub publishing job. Preserve the existing exact workflow definition as rollback evidence within its existing n8n version history.
+
+Change only the jsCode of existing node rm-seo-build-publish-run (Build SEO Publish Run) and remove its sole outbound main connection to Create SEO Publish Run. Preserve the node identity, its inbound connection from Monthly CREATE Capacity? true output, other nodes, credentials, settings, and disconnected downstream branch. The replacement code is:
+
+```js
+const s=$input.first().json;
+return [{json:{...s,status:'PAUSED',phase:'PUBLISH_HANDOFF',reason_code:'CI_RETIREMENT_PUBLISHING_PAUSED',next_action:'NONE',terminal:true,published:false,publish_run_id:null}}];
+```
+
+Use the existing exact expected-updatedAt check and publish_if_active=true. Verify the active definition has no path from the paused handoff to Create SEO Publish Run, no other definition changed, and a real eligible handoff reports PAUSED without creating a publish run. Do not invent production inputs or create a live publication to test the pause; if the real eligible handoff is unavailable, report the verification blocker and retain the dispatcher. After rechecking the broker and queued/in-progress required jobs, deactivate only RM-SEO-002-SORO-LOCAL-DISPATCH (fsCBFnt4tzlwYzeN) using the existing bounded operation and verify active=false. Verify existing Search Console collection, learning and broker remain available. Preserve rollback and source history. No workflow deletion, new workflow, direct database write, website publication, or runner removal is authorized by this change. Independent review of this exact runtime proposal and the policy is required before live execution.
+
 ## Release policy
 
 Production requires: approved source review; new V2 guard and SEO audit passing; VPS desktop/mobile EN/ZH/MS browser evidence; 17 media paths playable; contact conversion event verification; indexed URL preservation; checked authority-emblem use; rollback identity; deployed site readback. No green assertion from a static ZIP alone.
